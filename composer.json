@@ -1,10 +1,10 @@
 {
   "name": "cachly-dev/sdk",
-  "description": "Official PHP SDK for cachly.dev – Managed Valkey/Redis cache with semantic AI caching",
+  "description": "Community-maintained PHP client for the cachly cache API. cachly is shared team memory for AI coding tools: https://cachly.dev",
   "type": "library",
   "license": "MIT",
   "version": "0.1.0-beta.1",
-  "keywords": ["redis", "valkey", "cache", "cachly", "semantic-cache", "llm", "dsgvo", "eu"],
+  "keywords": ["cachly", "cache", "sdk", "client", "redis-client", "llm"],
   "homepage": "https://cachly.dev",
   "authors": [
     {
